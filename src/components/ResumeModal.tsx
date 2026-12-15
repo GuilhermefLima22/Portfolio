@@ -271,30 +271,6 @@ export const ResumeModal: React.FC = () => {
 
               <div className="space-y-5">
                 
-                {/* Dentinho */}
-                <div className="space-y-1.5 pb-4 border-b border-white/[0.05]">
-                  <div className="flex flex-wrap items-baseline justify-between gap-1">
-                    <span className="font-display font-semibold text-paper text-sm sm:text-base flex items-center gap-2">
-                      <span>Dentinho — Bot de WhatsApp com IA & Painel</span>
-                      <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-500/10 text-amber-300 border border-amber-500/25">Código Privado (NDA)</span>
-                    </span>
-                    <span className="font-mono text-[11px] text-signal">
-                      Python • Gemini • FastAPI • SQLite
-                    </span>
-                  </div>
-                  <ul className="text-xs text-paper/80 space-y-1 leading-relaxed list-disc list-inside">
-                    <li>
-                      Bot inteligente para WhatsApp que tira dúvidas e ajuda a marcar horários, lembrando do contexto da conversa.
-                    </li>
-                    <li>
-                      Terminal de controle para acompanhar o atendimento em tempo real e testar as respostas da IA.
-                    </li>
-                    <li>
-                      API em FastAPI com banco de dados para salvar os pedidos e agendamentos com segurança.
-                    </li>
-                  </ul>
-                </div>
-
                 {/* Portuguinha */}
                 <div className="space-y-1.5 pb-4 border-b border-white/[0.05]">
                   <div className="flex flex-wrap items-baseline justify-between gap-1">
